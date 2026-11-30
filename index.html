@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mylinetenancy</title>
+    <script>
+        // Load theme immediately to prevent flash
+        (function() {
+            const savedTheme = localStorage.getItem('theme') || 'dark';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="main.css">
+    <!--
+
+--This is a first residential tenancy website in Lesotho developed by Cubicle Solutions, a technology data processing division asset unit of the Masquare Group Pty Ltd, a legally registered holding company--
+
+-->
+</head>
+<body>
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </button>
+
+    <!-- Sidebar Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+                <a href="contact.html" class="nav-item">
+                    Contact Us
+                </a>
+                <a href="signup.html" class="nav-item">
+                    Subscribe
+                </a>
+                <a href="survey.html" class="nav-item">
+                    Give Ratings
+                </a>
+                <a href="about.html" class="nav-item">
+                    About
+                </a>
+        <!--ADVERTISEMENTS-->
+        <div>
+            <img class="adverts" src="advertlongviewwindow.png">
+        </div>
+            <div class="sidebar-footer">
+                <div class="theme-toggle">
+                    <div class="theme-toggle-label">
+                    For Urgent Assistance, Call:5648-0621
+                    </div>
+                </div>
+            </div>
+        </aside>
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+                    <div class="logo">
+                            <img class="logo" src="MyLineLogo.png">
+                    </div>
+            <div class="header">
+                <!--NAVIGATION BAR-->
+                <div id="navibar">
+                    <ul>
+                        <li class="current">
+                            <a href="index.html">Home</a>
+                        </li>
+                        <li>
+                            <a href="properties.html">Properties for Renting</a>
+                        </li>
+                        <li>
+                            <a href="tenants.html">Subscribed Tenants</a>
+                        </li>
+                        <li>
+                            <a href="leases.html">Expiring Leases</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Content Wrapper -->
+            <div class="content-wrapper">
+                <div class="nobackgroundfilledhomecontent">
+                    <h>
+                        Download The Tenancy Code In Both English and Sesotho
+                    </h>
+                <div>
+                    <object data="English Tenancy Code.pdf" type=application/pdf" width="100%" height="100%">
+                        <p>English MyLine Tenancy Code: <a href="English Tenancy Code.pdf">Download PDF</a></p>
+                    </object>
+                </div>
+                <div>
+                    <object data="Sesotho Tenancy Code.pdf" type=application/pdf" width="100%" height="100%">
+                        <p>Sesotho MyLine Tenancy Code: <a href="Sesotho Tenancy Code.pdf">Download PDF</a></p>
+                    </object>
+                </div>
+                <!-- Top Movers -->
+                <div class="card movers-card">
+                    <div class="card-header">
+                        <h2 class="card-title">Top 10 Best Ranked Recidency Rentals</h2>
+                    </br>
+                    </br>
+                        <p>The rankings are done by compiling an accumulated rating systems which everyone
+                            can take part in.
+                        </p>
+                    </div>
+                    <div class="movers-list">
+                        <div class="mover-item">
+                            <div class="mover-rank">1</div>
+                            <div class="mover-coin">
+                                <div class="coin-icon stuck">⏹</div>
+                                <div class="coin-info">
+                                    <span class="coin-name">Property-Location</span>
+                                    <span class="coin-symbol">DMPTY#</span>
+                                </div>
+                            </div>
+                            <div class="mover-data">
+                                <span class="mover-price">00.0pts</span>
+                                <span class="mover-change positive">+00.0</span>
+                            </div>
+                        </div>
+                        <div class="mover-item">
+                            <div class="mover-rank">2</div>
+                            <div class="mover-coin">
+                                <div class="coin-icon stuck">⏹</div>
+                                <div class="coin-info">
+                                    <span class="coin-name">Property-Location</span>
+                                    <span class="coin-symbol">DMPTY#</span>
+                                </div>
+                            </div>
+                            <div class="mover-data">
+                                <span class="mover-price">00.0pts</span>
+                                <span class="mover-change positive">+00.0</span>
+                            </div>
+                        </div>
+                        <div class="mover-item">
+                            <div class="mover-rank">3</div>
+                            <div class="mover-coin">
+                                <div class="coin-icon stuck">⏹</div>
+                                <div class="coin-info">
+                                    <span class="coin-name">Property-Location</span>
+                                    <span class="coin-symbol">DMPTY#</span>
+                                </div>
+                            </div>
+                            <div class="mover-data">
+                                <span class="mover-price">00.0pts</span>
+                                <span class="mover-change positive">+00.0</span>
+                            </div>
+                        </div>
+                        <div class="mover-item">
+                            <div class="mover-rank">4</div>
+                            <div class="mover-coin">
+                                <div class="coin-icon stuck">⏹</div>
+                                <div class="coin-info">
+                                    <span class="coin-name">Property-Location</span>
+                                    <span class="coin-symbol">DMPTY#</span>
+                                </div>
+                            </div>
+                            <div class="mover-data">
+                                <span class="mover-price">00.0pts</span>
+                                <span class="mover-change positive">+00.0</span>
+                            </div>
+                        </div>
+                        <div class="mover-item">
+                            <div class="mover-rank">5</div>
+                            <div class="mover-coin">
+                                <div class="coin-icon stuck">⏹</div>
+                                <div class="coin-info">
+                                    <span class="coin-name">Property-Location</span>
+                                    <span class="coin-symbol">DMPTY#</span>
+                                </div>
+                            </div>
+                            <div class="mover-data">
+                                <span class="mover-price">00.0pts</span>
+                                <span class="mover-change positive">+00.0</span>
+                            </div>
+                        </div>
+                        <div class="mover-item">
+                            <div class="mover-rank">6</div>
+                            <div class="mover-coin">
+                                <div class="coin-icon stuck">⏹</div>
+                                <div class="coin-info">
+                                    <span class="coin-name">Property-Location</span>
+                                    <span class="coin-symbol">DMPTY#</span>
+                                </div>
+                            </div>
+                            <div class="mover-data">
+                                <span class="mover-price">00.0pts</span>
+                                <span class="mover-change positive">+00.0</span>
+                            </div>
+                        </div>
+                        <div class="mover-item">
+                            <div class="mover-rank">7</div>
+                            <div class="mover-coin">
+                                <div class="coin-icon stuck">⏹</div>
+                                <div class="coin-info">
+                                    <span class="coin-name">Property-Location</span>
+                                    <span class="coin-symbol">DMPTY#</span>
+                                </div>
+                            </div>
+                            <div class="mover-data">
+                                <span class="mover-price">00.0pts</span>
+                                <span class="mover-change positive">+00.0</span>
+                            </div>
+                        </div>
+                        <div class="mover-item">
+                            <div class="mover-rank">8</div>
+                            <div class="mover-coin">
+                                <div class="coin-icon stuck">⏹</div>
+                                <div class="coin-info">
+                                    <span class="coin-name">Property-Location</span>
+                                    <span class="coin-symbol">DMPTY#</span>
+                                </div>
+                            </div>
+                            <div class="mover-data">
+                                <span class="mover-price">00.0pts</span>
+                                <span class="mover-change positive">+00.0</span>
+                            </div>
+                        </div>
+                        <div class="mover-item">
+                            <div class="mover-rank">9</div>
+                            <div class="mover-coin">
+                                <div class="coin-icon stuck">⏹</div>
+                                <div class="coin-info">
+                                    <span class="coin-name">Property-Location</span>
+                                    <span class="coin-symbol">DMPTY#</span>
+                                </div>
+                            </div>
+                            <div class="mover-data">
+                                <span class="mover-price">00.0pts</span>
+                                <span class="mover-change positive">+00.0</span>
+                            </div>
+                        </div>
+                        <div class="mover-item">
+                            <div class="mover-rank">10</div>
+                            <div class="mover-coin">
+                                <div class="coin-icon stuck">⏹</div>
+                                <div class="coin-info">
+                                    <span class="coin-name">Property-Location</span>
+                                    <span class="coin-symbol">DMPTY#</span>
+                                </div>
+                            </div>
+                            <div class="mover-data">
+                                <span class="mover-price">00.0pts</span>
+                                <span class="mover-change positive">+00.0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="nobackgroundfilledhomecontent">
+                    <h>
+                        PROMOTE WITH US HERE
+                    </h>
+                    <img class="homepromoimg" src="advert8.png">
+                </div>
+                <div class="homecontent">
+                    <div class="p3">
+                        <div class="abia">
+                            <h>
+                                ABIA RENTING OVERRALL ANALYSIS
+                            </h>
+                            <p>
+                                MyLine Tenancy Service is currently servicing 14 communities in the peripheral regions of the Ha Abia village.
+                                The 14 communities have an adequate rentals to capacitate over 5000 tenants at various price points.
+                            </p>
+                        </div>
+                    </div>
+                        <img class="contentimg" src="analysispic1.png">
+                        <h>
+                            ABIA TOTAL PROPERTIES = 1058
+                        </h>
+                        <!--<h>
+                            ABIA VACANCY RATE = 50%
+                        </h>-->
+                    </div>
+                </div>
+                <div class="nobackgroundfilledhomecontent">
+                    <h>
+                        PROMOTE WITH US HERE
+                    </h>
+                    <img class="homepromoimg" src="advert8.png">
+                </div>
+                <!--<div class="homecontent">
+                    <div class="lithoteng">
+                        <div class="p3">
+                            <h>
+                                LITHOTENG RENTING OVERRALL ANALYSIS
+                            </h>
+                            <p>
+                                Demand for the property market is the quantity of space or number of units demanded at various prices. 
+                                The fundamental law of demand in the property market, states that, the quantity demanded declines with 
+                                price or that lower amount of space or number of units is demanded at higher prices.
+                            </p>
+                        </div>
+                        <img class="contentimg" src="analysispic2.png">
+                        <h>
+                            LITHOTENG TOTAL PROPERTIES = 676
+                        </h>
+                        <h>
+                            LITHOTENG VACANCY RATE = 65%
+                        </h>
+                    </div>
+                </div>-->
+            </div>
+            <!-- Copyright -->
+            <footer class="copyright">
+                Copyright &copy; 2026 Masquare Group Pty Ltd.
+                <br>
+                <span>
+                    <a href="about.html">About</a>
+                </span>
+                ..........
+                <span>
+                    <a href="contact.html">Contact Us</a>
+                </span>
+            </footer>
+        </main>
+    </div>
+    <script src="templatemo-crypto-script.js"></script>
+</body>
+</html>
