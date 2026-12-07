@@ -246,12 +246,21 @@ ul li a {
     min-width: 100%;
     border-radius: 5px;
 }
+
 .homepromoimg {
     max-width: 45%;
     min-width: 100%;
     margin-left: auto;
     margin-right: auto;
 }
+
+.adverts {
+   max-width: 45%;
+   min-width: 100%;
+   margin-left: auto;
+   margin-right: auto;
+}
+
 .tenantranking {
     border-left-width: auto;
     border-right-width: auto;
